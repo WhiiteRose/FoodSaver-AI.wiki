@@ -1,34 +1,34 @@
 # FAQ
 
-## Pourquoi la cle OpenAI dans `.env` ne change rien ?
+## Why does setting `VITE_OPENAI_API_KEY` not change behavior?
 
-La version actuelle du projet ne fait pas d'appel OpenAI.
-Le composant `RecipeGenerator.jsx` utilise une generation de recette mockee.
+In the current codebase, recipes are generated with a local mock function.
+There is no active OpenAI API call yet.
 
-## Ou sont stockees mes donnees ?
+## Where is my data stored?
 
-Dans le navigateur, via `localStorage` (cle `foodItems`).
-Les donnees ne sont pas synchronisees sur un serveur.
+Data is stored in browser `localStorage` under the `foodItems` key.
+There is no server-side sync in the current version.
 
-## Comment reinitialiser mes donnees ?
+## How do I reset my data?
 
-Option 1 :
-- vider `localStorage` depuis les DevTools du navigateur
+Option 1:
+- clear `localStorage` in browser DevTools
 
-Option 2 :
-- supprimer les items un par un depuis l'interface
+Option 2:
+- delete items one by one in the UI
 
-## Pourquoi je ne peux pas generer de recette ?
+## Why can I not generate a recipe?
 
-La generation est desactivee tant qu'aucun ingredient n'est selectionne.
-Il faut au moins un item actif coche dans la liste.
+Recipe generation is disabled until at least one ingredient is selected.
+Make sure you have active pantry items and check one or more ingredients.
 
-## Les items expires sont-ils supprimes automatiquement ?
+## Are expired items removed automatically?
 
-Non. Ils restent visibles tant qu'ils ne sont pas marques comme consommes ou supprimes.
+No. Items remain until they are manually deleted or marked as consumed.
 
-## Puis-je utiliser l'application hors ligne ?
+## Can I use the app offline?
 
-Partiellement oui.
-La logique actuelle est locale et persiste en `localStorage`.
-Un futur appel API pour les recettes necessitera une connexion reseau.
+Partially yes.
+The current logic is local and persists in `localStorage`.
+Future external API integrations will require internet access.

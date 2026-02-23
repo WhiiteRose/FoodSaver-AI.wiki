@@ -1,29 +1,29 @@
 # Roadmap
 
-## Priorite haute
+## High Priority
 
-- Connecter la generation de recettes a une vraie API LLM
-- Ajouter une validation plus robuste des formulaires
-- Gerer explicitement les items expires (filtres, vues, actions)
-- Ajouter une couche de tests (unitaires + integration)
+- connect recipe generation to a real LLM API
+- add stronger form validation
+- add explicit handling for expired items (filters, views, actions)
+- introduce automated tests (unit + integration)
 
-## Priorite moyenne
+## Medium Priority
 
-- Ajouter des profils utilisateurs
-- Synchroniser les donnees via backend (API + DB)
-- Ajouter des rappels automatiques (mail/push)
-- Permettre des unites de quantite structurees
+- add user profiles
+- sync data through backend API + database
+- add automatic reminders (email or push notifications)
+- support structured quantity units
 
-## Priorite basse
+## Low Priority
 
-- Partage de recettes entre utilisateurs
-- Gamification avancee (streaks, objectifs mensuels)
-- Internationalisation complete (i18n)
-- Export des statistiques (CSV/PDF)
+- recipe sharing between users
+- advanced gamification (streaks, monthly goals)
+- full internationalization (i18n)
+- stats export (CSV/PDF)
 
-## Definition of Done pour les futures features
+## Definition of Done for Future Features
 
-- UX coherent avec l'existant
-- pas de regression fonctionnelle sur les 3 vues
-- etat persiste correctement
-- documentation mise a jour (README + wiki)
+- UX stays consistent with existing design
+- no regression across Pantry, Recipes, and Impact views
+- state persistence works correctly
+- docs are updated (`README` + wiki)

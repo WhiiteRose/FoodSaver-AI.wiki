@@ -1,10 +1,10 @@
 ## FoodSaver AI Wiki
 
 - [Home](Home)
-- [Installation et configuration](Installation-et-Configuration)
-- [Fonctionnalites](Fonctionnalites)
-- [Architecture technique](Architecture-Technique)
-- [Guide de contribution](Guide-de-Contribution)
+- [Installation and Setup](Installation-and-Setup)
+- [Features](Features)
+- [Technical Architecture](Technical-Architecture)
+- [Contribution Guide](Contribution-Guide)
 - [Roadmap](Roadmap)
 - [FAQ](FAQ)
-- [Publier sur GitHub](Publier-sur-GitHub-Wiki)
+- [Publish to GitHub Wiki](Publish-to-GitHub-Wiki)

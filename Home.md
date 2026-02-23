@@ -1,34 +1,34 @@
 # FoodSaver AI Wiki
 
-Bienvenue dans la documentation du projet `FoodSaver-AI`.
+Welcome to the `FoodSaver-AI` project wiki.
 
-## Demo en ligne
+## Live Demo
 
 https://foodsaver-ai.vercel.app/
 
-FoodSaver AI est une application React/Vite qui aide a reduire le gaspillage alimentaire grâce a :
+FoodSaver AI is a React/Vite web app that helps reduce household food waste with:
+- pantry tracking
+- recipe generation from available ingredients
+- environmental impact metrics
 
-- un suivi du garde-manger
-- une generation de recettes basée sur les ingredients disponibles
-- un tableau de bord d'impact environnemental
+## Quick Navigation
 
-## Navigation rapide
-
-- [Installation et configuration](Installation-et-Configuration)
-- [Fonctionnalités](Fonctionnalités)
-- [Architecture technique](Architecture-Technique)
-- [Guide de contribution](Guide-de-Contribution)
+- [Installation and Setup](Installation-and-Setup)
+- [Features](Features)
+- [Technical Architecture](Technical-Architecture)
+- [Contribution Guide](Contribution-Guide)
 - [Roadmap](Roadmap)
 - [FAQ](FAQ)
+- [Publish to GitHub Wiki](Publish-to-GitHub-Wiki)
 
-## Resumé du projet
+## Project Summary
 
-- Type : application frontend (SPA React)
-- Persistance : `localStorage` du navigateur
-- API backend : aucune
-- IA recettes : logique mockee côté client
+- Type: frontend SPA
+- Persistence: browser `localStorage`
+- Backend API: none in the current version
+- AI recipes: local mock generation in the current version
 
-## Demarrage rapide
+## Quick Start
 
 ```bash
 git clone https://github.com/WhiiteRose/FoodSaver-AI.git
@@ -37,10 +37,10 @@ npm install
 npm run dev
 ```
 
-Application disponible sur `http://localhost:5173`.
+App runs at `http://localhost:5173`.
 
-## Liens utiles
+## Useful Links
 
-- Repository : `https://github.com/WhiiteRose/FoodSaver-AI`
-- README projet : `README.md`
-- Captures d'ecran : `public/screenshots/`
+- Repository: `https://github.com/WhiiteRose/FoodSaver-AI`
+- Project README: `README.md`
+- Screenshots: `public/screenshots/`
