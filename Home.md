@@ -3,8 +3,9 @@
 Bienvenue dans la documentation du projet `FoodSaver-AI`.
 
 FoodSaver AI est une application React/Vite qui aide a reduire le gaspillage alimentaire grace a :
+
 - un suivi du garde-manger
-- une generation de recettes basee sur les ingredients disponibles
+- une generation de recettes basée sur les ingredients disponibles
 - un tableau de bord d'impact environnemental
 
 ## Navigation rapide
