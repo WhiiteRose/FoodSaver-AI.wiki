@@ -2,6 +2,10 @@
 
 Bienvenue dans la documentation du projet `FoodSaver-AI`.
 
+## Demo en ligne
+
+https://foodsaver-ai.vercel.app/
+
 FoodSaver AI est une application React/Vite qui aide a reduire le gaspillage alimentaire grâce a :
 
 - un suivi du garde-manger
